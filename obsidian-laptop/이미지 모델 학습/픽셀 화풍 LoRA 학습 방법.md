@@ -17,13 +17,13 @@ FLUX.2 klein 4B Base에 원하는 픽셀 화풍을 추가하는 방법이다.
 
 ## 환경
 
-| 항목 | 내용 |
-|---|---|
-| GPU | RTX 5070 Ti 16GB |
-| RAM | 32GB |
-| 학습 도구 | AI Toolkit, `C:\ai-toolkit` |
-| 모델 | `black-forest-labs/FLUX.2-klein-base-4B` (Apache 2.0) |
-| 모델 저장 위치 | `C:\Users\mg0320\.cache\huggingface` |
+| 항목       | 내용                                                    |
+| -------- | ----------------------------------------------------- |
+| GPU      | RTX 5070 Ti 16GB                                      |
+| RAM      | 32GB                                                  |
+| 학습 도구    | AI Toolkit, `C:\ai-toolkit`                           |
+| 모델       | `black-forest-labs/FLUX.2-klein-base-4B` (Apache 2.0) |
+| 모델 저장 위치 | `C:\Users\mg0320\.cache\huggingface`                  |
 
 ## LoRA란?
 
