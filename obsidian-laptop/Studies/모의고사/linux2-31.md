@@ -1,5 +1,9 @@
 # Day 31 · 리다이렉션, 파이프, 메타문자
 
+![표준 입력 0, 출력 1, 에러 2](img/l31.svg)
+
+![리다이렉션은 왼쪽부터 처리된다](img/m31.svg)
+
 ## 표준 입출력
 
 | 번호 | 이름 | 기본 |
@@ -52,7 +56,162 @@
 | $$ | 현재 셸 PID |
 | $0, $1, $# | 스크립트 이름, 첫 인자, 인자 개수 |
 
-## 기출 스타일 5문제
+## 풀어서 이해하기
+
+- 리다이렉션은 왼쪽부터 처리한다. `2>&1` 은 "2번을 지금 1번이 가리키는 곳으로" 라는 뜻이라 순서가 바뀌면 결과가 달라진다.
+- 파이프는 표준 출력만 넘긴다. 에러까지 넘기려면 `2>&1 |` 를 쓴다.
+- 작은따옴표는 모두 글자 그대로, 큰따옴표는 변수만 바꿔 준다. 공백이 있는 변수는 큰따옴표로 감싸야 한 덩어리로 다뤄진다.
+- 종료 값 0 이 성공이다. 프로그래밍 언어의 참, 거짓과 반대라 헷갈리기 쉽다.
+
+## 순서가 왜 중요한가
+
+`cmd > a 2>&1` 을 왼쪽부터 따라가 보자.
+
+| 단계 | 1번이 가리키는 곳 | 2번이 가리키는 곳 |
+|---|---|---|
+| 시작 | 화면 | 화면 |
+| > a | a | 화면 |
+| 2>&1 | a | a |
+
+`cmd 2>&1 > a` 는 이렇게 된다.
+
+| 단계 | 1번 | 2번 |
+|---|---|---|
+| 2>&1 | 화면 | 화면 (1번이 지금 가리키는 곳) |
+| > a | a | 화면 |
+
+## 와일드카드 예제
+
+파일이 a1.txt, a2.txt, a10.txt, b1.txt, A1.txt 일 때:
+
+| 패턴 | 맞는 파일 |
+|---|---|
+| a*.txt | a1, a2, a10 |
+| a?.txt | a1, a2 |
+| [ab]1.txt | a1, b1 |
+| a[!1].txt | a2 |
+| {a1,b1}.txt | a1, b1 |
+
+## xargs 안전하게 쓰기
+
+파일 이름에 공백이 있으면 둘로 나뉜다. `find . -name "*.bak" -print0` 를 `xargs -0 rm` 에 넘기면 안전하다. `xargs -n 1` 은 하나씩, `-I {}` 는 원하는 자리에 넣는다.
+
+## 명령 묶기
+
+- `( cd /tmp; ls )` 는 자식 셸에서 실행해 현재 디렉토리가 바뀌지 않는다.
+- `{ a; b; } > log` 는 현재 셸에서 실행하고 출력을 한꺼번에 보낸다.
+
+## 터미널에서 해 보기
+
+실제로 실행한 결과다. 명령을 먼저 읽고 결과를 예상해 본 뒤 확인하자.
+
+**1.** 정상 출력과 에러를 다른 파일로 나눈다
+
+```
+$ ls /etc/hosts /none > out 2> err; echo "출력:"; cat out; echo "에러:"; cat err
+출력:
+/etc/hosts
+에러:
+ls: cannot access '/none': No such file or directory
+```
+
+**2.** 둘을 한 파일에 모은다
+
+```
+$ ls /etc/hosts /none > all 2>&1; wc -l < all
+2
+```
+
+**3.** 순서를 바꾸면 에러만 파이프로 넘어간다
+
+```
+$ ls /etc/hosts /none 2>&1 > only | sed 's/^/[파이프로 온 것] /'
+[파이프로 온 것] ls: cannot access '/none': No such file or directory
+```
+
+**4.** 성공과 실패에 따른 연결
+
+```
+$ true && echo 성공하면; false || echo 실패하면; false; echo "종료 값 $?"
+성공하면
+실패하면
+종료 값 1
+```
+
+**5.** 큰따옴표와 작은따옴표의 차이
+
+```
+$ echo "$HOME"; echo '$HOME'; echo "오늘은 $(date +%Y)년"
+/root
+$HOME
+오늘은 2027년
+```
+
+**6.** 끝단어가 나올 때까지 입력으로 쓴다
+
+```
+$ cat << END | tr a-z A-Z
+> first
+> second
+> END
+FIRST
+SECOND
+```
+
+**7.** 화면에 내보내면서 파일에도 쓴다
+
+```
+$ echo one | tee t1 | wc -c; echo two | tee -a t1 > /dev/null; cat t1
+4
+one
+two
+```
+
+**8.** 중괄호 펼치기와 와일드카드
+
+```
+$ echo {a,b}{1,2}; touch f1 f2 f10; ls f?; ls f[!1]
+a1 a2 b1 b2
+f1
+f2
+f2
+```
+
+## 바로 답하기
+
+답을 가리고 말해 본 뒤 펼친다.
+
+1. 출력을 파일에 이어 쓰기
+2. 에러만 파일로 보내기
+3. 에러만 버리기
+4. 출력과 에러를 모두 파일로 보내기
+5. 파일을 표준 입력으로 쓰기
+
+<details><summary>답 보기</summary>
+
+1. `cmd >> a.log`
+2. `cmd 2> err.log`
+3. `cmd 2> /dev/null`
+4. `cmd > all.log 2>&1`
+5. `cmd < in.txt`
+
+</details>
+
+6. 출력을 보면서 파일에도 저장하기
+7. 앞이 실패했을 때만 뒤를 실행하기
+8. 앞이 성공했을 때만 뒤를 실행하기
+9. 찾은 목록을 인자로 넘겨 지우기
+
+<details><summary>답 보기</summary>
+
+6. `cmd | tee a.log`
+7. `a || b`
+8. `a && b`
+9. `find . -name "*.bak" | xargs rm`
+
+</details>
+
+## 기출 스타일 10문제
 
 1. 출력과 에러를 모두 all.log 에 저장하는 것은?
    ① cmd 1>2 all.log ② cmd < all.log 2>&1 ③ cmd > all.log 2>&1 ④ cmd 2>&1 > all.log
@@ -64,13 +223,37 @@
    ① split ② cat > ③ xargs ④ tee
 5. 작은따옴표 안에 쓴 $HOME 은 어떻게 처리되는가?
    ① 홈 디렉토리 경로로 바뀐다 ② 빈 문자열이 된다 ③ 오류가 난다 ④ 글자 그대로 $HOME 으로 출력된다
+6. cmd 2>&1 > a.log 를 실행하면 에러 메시지는?
+   ① a.log 에 저장된다 ② 버려진다 ③ 화면에 나온다 ④ 두 곳에 모두 나온다
+7. 공백이 든 파일 이름을 안전하게 넘기는 조합은?
+   ① find -ls 와 xargs -n 1 ② ls 와 xargs ③ find -print0 과 xargs -0 ④ find -print 와 xargs
+8. 현재 셸의 디렉토리를 바꾸지 않고 다른 곳에서 명령을 실행하는 표기는?
+   ① { cd /tmp; ls; } ② cd /tmp; ls ③ ( cd /tmp; ls ) ④ cd /tmp && ls
+9. a[!1].txt 와 맞는 파일은?
+   ① a10.txt ② a1.txt ③ b1.txt ④ a2.txt
+10. 여러 줄의 입력을 스크립트 안에서 바로 넣는 방법은?
+   ① < END ② >> END ③ << END 로 시작하는 히어 도큐먼트 ④ 2> END
+
+## 외부 자료
+
+- [bash 리다이렉션 (TLDP)](https://tldp.org/LDP/abs/html/io-redirection.html)
+- [위키백과: 표준 스트림](https://ko.wikipedia.org/wiki/%ED%91%9C%EC%A4%80_%EC%8A%A4%ED%8A%B8%EB%A6%BC)
+- [bash 설명서](https://man7.org/linux/man-pages/man1/bash.1.html)
+- [tee 설명서](https://man7.org/linux/man-pages/man1/tee.1.html)
+- [xargs 설명서](https://man7.org/linux/man-pages/man1/xargs.1.html)
+- [유튜브에서 강의 찾기](https://www.youtube.com/results?search_query=%EB%A6%AC%EB%88%85%EC%8A%A4%EB%A7%88%EC%8A%A4%ED%84%B0%202%EA%B8%89%20%EB%A6%AC%EB%8B%A4%EC%9D%B4%EB%A0%89%EC%85%98%2C%20%ED%8C%8C%EC%9D%B4%ED%94%84%2C%20%EB%A9%94%ED%83%80%EB%AC%B8%EC%9E%90)
 
 ---
 
-정답: 1 ③ 2 ② 3 ④ 4 ④ 5 ④
+정답: 1 ③ 2 ② 3 ④ 4 ④ 5 ④ 6 ③ 7 ③ 8 ③ 9 ④ 10 ③
 
 1. 순서가 반대면 에러는 화면으로 나간다.
 2. 세미콜론은 성공 여부와 상관없이 실행한다.
 3. 0 이면 성공, 그 외는 실패.
 4. 파이프 뒤에 쓴다. -a 는 이어 쓰기.
 5. 큰따옴표 안에서는 경로로 바뀐다.
+6. 2번이 먼저 화면을 가리키게 된 뒤 1번만 파일로 바뀐다.
+7. 이름 사이를 널 문자로 구분한다.
+8. 괄호는 자식 셸에서 실행한다.
+9. 대괄호 하나는 글자 하나다. a10 은 글자가 하나 더 있어 맞지 않는다.
+10. 끝단어가 혼자 있는 줄까지가 입력이다.
