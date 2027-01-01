@@ -91,8 +91,8 @@
 
 ## 사진으로 보기
 
-![변압기](img/p-transformer.png)
-사진: Raimond Spekking, CC BY-SA 4.0, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:Philips_N4422_without_background.png)
+![전봇대 위의 배전용 변압기](img/p-pole2.jpg)
+사진: Glogger, CC BY-SA 3.0, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:Polemount-singlephase-closeup.jpg)
 
 ## 예제 풀이
 

@@ -76,11 +76,6 @@
 | 건물 지하 수변전실 | 몰드변압기 |
 | 정류기 전원 | 6상, 12상 결선 변압기 |
 
-## 사진으로 보기
-
-![변류기](img/p-ct.jpg)
-사진: Elg~commonswiki, CC BY-SA 3.0, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:Leistungsschalter-110KV.jpg)
-
 ## 예제 풀이
 
 첫 예제는 풀이를 따라 읽고, 연습은 직접 푼 뒤 펼쳐 본다.

@@ -303,7 +303,7 @@ L = 100 mH, C = 10 μF 인 직렬회로의 공진 주파수는 약 몇 Hz 인가
 
 - [공진 회로 움직여 보기 (Falstad)](https://www.falstad.com/circuit/e-lrc.html)
 - [직류 회로 실험실 (PhET, 한국어)](https://phet.colorado.edu/ko/simulations/circuit-construction-kit-dc)
-- [위키백과: 공진](https://ko.wikipedia.org/wiki/%EA%B3%B5%EC%A7%84)
+- [위키백과: RLC 회로](https://ko.wikipedia.org/wiki/RLC_%ED%9A%8C%EB%A1%9C)
 - [위키백과: 테브난의 정리](https://ko.wikipedia.org/wiki/%ED%85%8C%EB%B8%8C%EB%82%9C%EC%9D%98_%EC%A0%95%EB%A6%AC)
 - [유튜브에서 강의 찾기](https://www.youtube.com/results?search_query=%EC%A0%84%EA%B8%B0%EA%B8%B0%EC%82%AC%20%ED%95%84%EA%B8%B0%20%EA%B3%B5%EC%A7%84%2C%20%EA%B2%B0%ED%95%A9%ED%9A%8C%EB%A1%9C%2C%20%ED%9A%8C%EB%A1%9C%EB%A7%9D%20%EC%A0%95%EB%A6%AC)
 

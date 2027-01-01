@@ -101,10 +101,13 @@
 
 ## 사진으로 보기
 
-![차단기](img/p-breaker.jpg)
-사진: own, CC BY-SA 3.0, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:Jtecul.jpg)
+![110 kV 단로기](img/p-ds.jpg)
+사진: Buryka, CC BY-SA 3.0, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:RNDZ-1-110.jpg)
 
-![가스 차단기](img/p-sf6.jpg)
+![진공차단기 안의 진공 인터럽터](img/p-vi.jpg)
+사진: Dingy, CC BY-SA 3.0, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:Vacuum_interrupter.jpg)
+
+![고전압 개폐 설비](img/p-sf6.jpg)
 사진: Novoklimov, CC BY 4.0, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:High-voltage_switchgear_29.jpg)
 
 ## 예제 풀이

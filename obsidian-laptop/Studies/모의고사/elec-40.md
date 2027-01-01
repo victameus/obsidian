@@ -125,6 +125,15 @@ Q = 500×10⁶ × 1.2 × 0.7/(365 × 24 × 3,600) = 13.3 m³/s
 ![카플란 수차](img/p-kaplan.jpg)
 사진: uploaded by Duk, Public domain, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:Kaplan_turbine_bonneville.jpg)
 
+![가압수형 원자력발전소](img/p-pwr.jpg)
+사진: NRC, Public domain, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:Vogtle_NPP.jpg)
+
+![화력발전소의 냉각탑](img/p-tower.jpg)
+사진: User:zootalures (Owen Cliffe), CC BY-SA 3.0, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:Didcot_power_station_cooling_tower_zootalures.jpg)
+
+![싼샤댐 수력발전소](img/p-dam.jpg)
+사진: Source file: Le Grand Portage, CC BY 2.0, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:ThreeGorgesDam-China2009.jpg)
+
 ## 예제 풀이
 
 첫 예제는 풀이를 따라 읽고, 연습은 직접 푼 뒤 펼쳐 본다.

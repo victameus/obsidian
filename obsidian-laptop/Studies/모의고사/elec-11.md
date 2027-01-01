@@ -93,7 +93,7 @@ Z₁ = 500 Ω 가공선 끝이 열려 있으면 Z₂ = ∞ 이므로 투과(전�
 
 ## 사진으로 보기
 
-![변전소의 피뢰기](img/p-arrester.jpg)
+![저압용 서지보호장치(SPD)](img/p-arrester.jpg)
 사진: Stan Zurek, Editor-in-Chief of Encyclopedia Magnet, CC BY-SA 4.0, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:IMO_SPD_40-275_Surge_Protection_Device_E-Magnetica.jpg)
 
 ## 예제 풀이

@@ -116,7 +116,7 @@
 
 ## 사진으로 보기
 
-![배전용 전주](img/p-pole.jpg)
+![배전용 전주와 전선](img/p-pole.jpg)
 사진: No machine-readable author provided. Silenceisfoo~, Public domain, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:SIF-Overhead-Wires-1-Cropped.jpg)
 
 ## 예제 풀이

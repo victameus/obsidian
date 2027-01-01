@@ -82,7 +82,7 @@ P = (241/δ)(f + 25)√(d/2D)·(E - E₀)² × 10⁻⁵ [kW/km/선]
 
 ## 사진으로 보기
 
-![애자](img/p-insulator.jpg)
+![철도용 애자](img/p-insulator.jpg)
 사진: Thermos, CC BY-SA 3.0, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:Insulator_railways.jpg)
 
 ![코로나 방전](img/p-corona.jpg)

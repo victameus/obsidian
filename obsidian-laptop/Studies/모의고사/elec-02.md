@@ -74,7 +74,7 @@
 
 ## 사진으로 보기
 
-![전선에 매단 댐퍼 (진동 방지)](img/p-damper.jpg)
+![전선에 매단 스톡브리지 댐퍼](img/p-damper.jpg)
 사진: Badics, CC BY-SA 3.0, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:Morning_Mist_in_Barnsley.JPG)
 
 ![가공전선](img/p-spacer.png)

@@ -109,6 +109,9 @@
 ![주상변압기](img/p-pole2.jpg)
 사진: Glogger, CC BY-SA 3.0, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:Polemount-singlephase-closeup.jpg)
 
+![전봇대에 단 리클로저](img/p-recloser.jpg)
+사진: Kkiefuik, CC BY 4.0, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:Pole-Mounted_Recloser_for_Power_Distribution.jpg)
+
 ## 예제 풀이
 
 첫 예제는 풀이를 따라 읽고, 연습은 직접 푼 뒤 펼쳐 본다.

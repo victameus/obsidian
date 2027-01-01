@@ -90,6 +90,11 @@
 | 절연이 교류의 1/√2 | 전압을 바꾸기 어려움 |
 | 주파수가 다른 계통을 잇는다 | 차단이 어렵다 (전류 0점이 없음) |
 
+## 사진으로 보기
+
+![동기조상기](img/p-sync.jpg)
+사진: Mriya, CC BY-SA 3.0, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:Templestowe_Synchronous_Condenser_1.jpg)
+
 ## 예제 풀이
 
 첫 예제는 풀이를 따라 읽고, 연습은 직접 푼 뒤 펼쳐 본다.

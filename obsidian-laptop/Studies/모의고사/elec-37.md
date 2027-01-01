@@ -327,7 +327,7 @@ C₀ 는 공기만 있을 때의 용량. εs = 3 이면 직렬은 1.5C₀, 병�
 ## 외부 자료
 
 - [전기와 자기 (HyperPhysics)](http://hyperphysics.phy-astr.gsu.edu/hbase/emcon.html)
-- [위키백과: 유전체](https://ko.wikipedia.org/wiki/%EC%9C%A0%EC%A0%84%EC%B2%B4)
+- [위키백과: 유전율](https://ko.wikipedia.org/wiki/%EC%9C%A0%EC%A0%84%EC%9C%A8)
 - [위키백과: 앙페르 회로 법칙](https://ko.wikipedia.org/wiki/%EC%95%99%ED%8E%98%EB%A5%B4_%ED%9A%8C%EB%A1%9C_%EB%B2%95%EC%B9%99)
 - [위키백과: 로런츠 힘](https://ko.wikipedia.org/wiki/%EB%A1%9C%EB%9F%B0%EC%B8%A0_%ED%9E%98)
 - [유튜브에서 강의 찾기](https://www.youtube.com/results?search_query=%EC%A0%84%EA%B8%B0%EA%B8%B0%EC%82%AC%20%ED%95%84%EA%B8%B0%20%EC%9C%A0%EC%A0%84%EC%B2%B4%2C%20%EC%A0%84%EB%A5%98%2C%20%EC%9E%90%EA%B3%84)

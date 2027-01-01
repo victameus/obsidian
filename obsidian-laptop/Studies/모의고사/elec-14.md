@@ -89,7 +89,7 @@ TT 에서 전원 접지 5 Ω, 기기 접지 50 Ω 이면 전류는 220/55 = 4 A 
 
 ## 사진으로 보기
 
-![누전차단기](img/p-rcd.png)
+![누전차단기의 동작 원리 (원문 그림)](img/p-rcd.png)
 사진: de:User:Elchriso, CC BY-SA 3.0, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:FISkizze_fixed_for_dark_theme.svg)
 
 ## 예제 풀이

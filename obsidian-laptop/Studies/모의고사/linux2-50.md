@@ -86,10 +86,10 @@
 
 ## 사진으로 보기
 
-![GIMP 화면](img/p-gimp.png)
+![GIMP 로고](img/p-gimp.png)
 사진: Aryeom Han, CC BY-SA 4.0, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:The_GIMP_icon_-_v3.0.svg)
 
-![Inkscape 화면](img/p-inkscape.png)
+![Inkscape 로고](img/p-inkscape.png)
 사진: Andrew Michael Fitzsimon, CC BY-SA 3.0, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:Inkscape_Logo.svg)
 
 ## 바로 답하기

@@ -237,7 +237,7 @@
 
 ## 외부 자료
 
-- [위키백과: 단락](https://ko.wikipedia.org/wiki/%EB%8B%A8%EB%9D%BD)
+- [위키백과: 합선](https://ko.wikipedia.org/wiki/%ED%95%A9%EC%84%A0)
 - [유튜브에서 강의 찾기](https://www.youtube.com/results?search_query=%EC%A0%84%EA%B8%B0%EA%B8%B0%EC%82%AC%20%ED%95%84%EA%B8%B0%20%EB%8B%A8%EB%9D%BD%EC%A0%84%EB%A5%98%EC%99%80%20%25%EC%9E%84%ED%94%BC%EB%8D%98%EC%8A%A4)
 
 ---

@@ -219,7 +219,7 @@ Cat!
 
 - [vim 연습 (브라우저에서 바로)](https://www.openvim.com/)
 - [vim 공식 도움말](https://vimhelp.org/)
-- [위키백과: VI](https://ko.wikipedia.org/wiki/VI)
+- [위키백과: Ex (유닉스)](https://ko.wikipedia.org/wiki/Ex_%28%EC%9C%A0%EB%8B%89%EC%8A%A4%29)
 - [유튜브에서 강의 찾기](https://www.youtube.com/results?search_query=%EB%A6%AC%EB%88%85%EC%8A%A4%EB%A7%88%EC%8A%A4%ED%84%B0%202%EA%B8%89%20vi%20%EC%9D%B4%EB%8F%99%EA%B3%BC%20%ED%8E%B8%EC%A7%91)
 
 ---

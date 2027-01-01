@@ -216,7 +216,7 @@ no crontab for root
 ## 외부 자료
 
 - [crontab 시간 바로 풀이 (crontab.guru)](https://crontab.guru/#30_9_*_*_1-5)
-- [위키백과: 에스토니아 크론](https://ko.wikipedia.org/wiki/%EC%97%90%EC%8A%A4%ED%86%A0%EB%8B%88%EC%95%84_%ED%81%AC%EB%A1%A0)
+- [위키백과: Cron](https://ko.wikipedia.org/wiki/Cron)
 - [crontab 설명서](https://man7.org/linux/man-pages/man5/crontab.5.html)
 - [crontab 설명서](https://man7.org/linux/man-pages/man1/crontab.1.html)
 - [cron 설명서](https://man7.org/linux/man-pages/man8/cron.8.html)

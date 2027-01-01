@@ -105,6 +105,9 @@
 ![변전소](img/p-substation.jpg)
 사진: Allalone89, Public domain, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:Melbourne_Terminal_Station.JPG)
 
+![태양광 모듈](img/p-solar.jpg)
+사진: Wikipedeon, CC BY-SA 4.0, [위키미디어 공용](https://commons.wikimedia.org/wiki/File:Dji_fly_20230602_13826_PM_27_1719032149374_photo_optimized.jpg)
+
 ## 예제 풀이
 
 첫 예제는 풀이를 따라 읽고, 연습은 직접 푼 뒤 펼쳐 본다.
